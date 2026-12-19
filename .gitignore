@@ -5,3 +5,7 @@ __pycache__/
 *.docx
 !docs/*.docx
 .streamlit/secrets.toml
+
+# Unpublished manuscript artefacts. This repository is public, so figures and
+# drafts derived from patient data stay out of it until the work is published.
+/*.png
